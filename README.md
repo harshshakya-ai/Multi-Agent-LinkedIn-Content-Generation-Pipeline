@@ -1,7 +1,7 @@
-LinkedIn Content Creator
-Multi-Agent Pipeline · LangGraph + Gemini
+# LinkedIn Content Creator
+## Multi-Agent Pipeline · LangGraph + Gemini
 A multi-agent system that researches a topic on the web, picks the angle that best fits your brand, writes a LinkedIn post in your voice, and has a critic score it, rewriting until it passes.
-Agent Pipeline
+## Agent Pipeline
 ```
 START
   │
@@ -55,17 +55,17 @@ EXA_API_KEY=your_exa_key
 FIRECRAWL_API_KEY=your_firecrawl_key
 NEWS_API_KEY=your_newsapi_key
 ```
-Get your keys here:
-Gemini: https://aistudio.google.com/apikey
-Tavily: https://tavily.com
-Exa: https://exa.ai
-Firecrawl: https://firecrawl.dev
-NewsAPI: https://newsapi.org
+## Get your keys here:
+### Gemini: https://aistudio.google.com/apikey
+### Tavily: https://tavily.com
+### Exa: https://exa.ai
+### Firecrawl: https://firecrawl.dev
+### NewsAPI: https://newsapi.org
 3. Run the pipeline
 ```bash
 python main.py
 ```
-How It Works
+## How It Works
 Set a broad theme in `main.py` (e.g. `"Agentic AI"`, `"LangGraph"`, `"RAG systems"`).
 The pipeline runs the four agents in sequence, looping Writer and Critic until the post is approved.
 The final approved post is printed to the console.
